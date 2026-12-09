@@ -1,20 +1,20 @@
 {
-  "name": "kws_decoder",
-  "package": "kws-decoder",
-  "version": "1.0.0",
-  "title": "مكتبة kws_decoder — مكتبة kws_decoder للغة APL للغة APL",
-  "description": "مكتبة kws_decoder للغة APL. كلمات عربية للغة APL تلف حزمة kws_decoder.",
-  "entry": "kws_decoder_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kws-decoder"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kws_decoder"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kws_decoder"
+ "name": "kws_decoder",
+ "package": "kws-decoder",
+ "version": "1.0.0",
+ "title": "مكتبة kws_decoder للغة APL",
+ "description": "مكتبة kws_decoder للغة APL. كلمات عربية للغة APL تلف حزمة kws_decoder.",
+ "entry": "kws_decoder_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kws-decoder"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kws_decoder"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kws_decoder"
 }
