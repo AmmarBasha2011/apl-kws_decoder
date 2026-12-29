@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kws_decoder للغة APL
 
 مكتبة kws_decoder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kws_decoder`.
